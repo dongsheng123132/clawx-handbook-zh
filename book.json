@@ -1,0 +1,11 @@
+{
+  "tool": "clawx",
+  "name": "ClawX",
+  "icon": "🦞",
+  "blurb": "图形版全能 AI 助手，像微信一样点点就能用，作图写作多模态都行",
+  "keywords": ["ClawX 中文教程", "ClawX 怎么用", "ClawX 安装", "OpenClaw 图形版"],
+  "repo": "clawx-handbook-zh",
+  "from": "clawx",
+  "blue": { "file": "蓝皮书-入门.md", "title": "ClawX 蓝皮书 · 安装配置入门" },
+  "red":  { "file": "红皮书-进阶.md", "title": "ClawX 红皮书 · 进阶实战与变现" }
+}
